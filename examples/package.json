@@ -18,7 +18,7 @@
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
-    "react-draggable": "^4.7.1",
+    "react-draggable": "^5.0.0",
     "react-popout": "^4.0.1",
     "react-router-dom": "^7.18.0",
     "react-xarrows": "workspace:*",
